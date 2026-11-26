@@ -16,6 +16,10 @@
       "exp.skeepers.role": "Freelance Full Stack Developer",
       "exp.skeepers.desc": "Public website and private admin panel built with React, Node.js and PostgreSQL. Modeled 18 tables, 11 charts and 35 SQL queries for analytics; automated event summaries and Excel reports.",
       "exp.skeepers.link": "Explore the project and its implementation ↗",
+      "exp.astra.date": "Nov. 2026",
+      "exp.astra.role": "Freelance Web Developer",
+      "exp.astra.desc": "Home medical and veterinary care website built with React (JSX), Vite and Framer Motion, published on a server on Railway. Includes a chatbot with two virtual assistants that answer users' questions.",
+      "exp.astra.link": "Explore the project and its implementation ↗",
 
       'hero.role.main': "Full Stack Developer",
       'hero.badge': "React · Node.js · PostgreSQL",
@@ -198,6 +202,10 @@
       "exp.skeepers.role": "Desarrollador Full Stack Freelance",
       "exp.skeepers.desc": "Desarrollo freelance del sitio público y panel de administración. Implementación de contenido editable, analítica y reportes con React, Node.js y PostgreSQL.",
       "exp.skeepers.link": "Ver el proyecto y su implementación ↗",
+      "exp.astra.date": "Nov. 2026",
+      "exp.astra.role": "Desarrollador Web Freelance",
+      "exp.astra.desc": "Sitio de atención médica y veterinaria a domicilio con React (JSX), Vite y Framer Motion, publicado en un servidor en Railway. Incluye un chatbot con dos asistentes virtuales que resuelven las dudas de los usuarios.",
+      "exp.astra.link": "Ver el proyecto y su implementación ↗",
 
       'hero.role.main': "Desarrollador Full Stack",
       'hero.badge': "React · Node.js · PostgreSQL",
