@@ -74,7 +74,7 @@ export function RetroDesktop(){
       case 'help':append('help · whoami · stack · projects · education · experience · contact · cv · clear');break;
       case 'whoami':append(L('Miguel Carranza / Full Stack Junior / cierre de tercer año en UVG. Medio tiempo por las mañanas.','Miguel Carranza / Junior Full Stack / finishing year three at UVG. Part-time mornings.'));break;
       case 'stack':append('React · Node.js · PostgreSQL · Docker · Git');break;
-      case 'ls':case 'projects':append('Los Skeepers · FleetControl · The Sunset Sessions','#featured');break;
+      case 'ls':case 'projects':append('Los Skeepers · Astramedic · FleetControl · The Sunset Sessions','#featured');break;
       case 'education':append(L('UVG / bases de datos, web, algoritmos, POO e ingeniería de software.','UVG / databases, web, algorithms, OOP and software engineering.'),'#education');break;
       case 'experience':append(L('Proyectos freelance y experiencia profesional.','Freelance projects and professional experience.'),'#experience');break;
       case 'contact':append('madcarranzaosorio@gmail.com','#contact');break;

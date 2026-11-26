@@ -132,7 +132,7 @@
         case 'help':line('help · about · stack · projects · cv · contact · clear');break;
         case 'about':line(L('Miguel Carranza / Full Stack Junior / UVG, cierre de tercer año. Medio tiempo por las mañanas.','Miguel Carranza / Junior Full Stack / UVG, finishing year three. Part-time mornings.'));break;
         case 'stack':line('React · Node.js · Express · PostgreSQL · Docker · Git');break;
-        case 'projects':line('Los Skeepers · FleetControl · The Sunset Sessions','pages/portafolio.html');break;
+        case 'projects':line('Los Skeepers · Astramedic · FleetControl · The Sunset Sessions','pages/portafolio.html');break;
         case 'cv':line(L('Abrir CV en PDF','Open PDF résumé'),'cv/Miguel_Carranza_CV.pdf?v=a45138de0c13');break;
         case 'contact':line('madcarranzaosorio@gmail.com','mailto:madcarranzaosorio@gmail.com');break;
         case 'clear':output.replaceChildren();break;

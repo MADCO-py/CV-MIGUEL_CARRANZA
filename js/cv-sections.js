@@ -32,6 +32,11 @@
         [L('Mi aporte','My contribution'), L('Desarrollo full stack del sitio público y panel privado con React, Node.js y PostgreSQL.','Full stack development of the public website and private dashboard with React, Node.js and PostgreSQL.')],
         [L('Entrega','Delivery'), L('Plataforma publicada, analítica de eventos y reportes exportables a Excel.','Published platform, event analytics and exportable Excel reports.')]
       ],
+      'astramedic': [
+        [L('Reto','Challenge'), L('Explicar un servicio médico y veterinario a domicilio y resolver las dudas de los usuarios.','Explain a home medical and veterinary service and answer users’ questions.')],
+        [L('Mi aporte','My contribution'), L('Sitio en React con planes para personas y mascotas y un chatbot con dos asistentes.','React website with plans for people and pets and a chatbot with two assistants.')],
+        [L('Entrega','Delivery'), L('Sitio publicado en Railway con dominio propio.','Website published on Railway with a custom domain.')]
+      ],
       'fleetcontrol': [
         [L('Reto','Challenge'), L('Identificar qué piloto tenía cada camión en una fecha concreta.','Identify which driver had each truck on a given date.')],
         [L('Mi aporte','My contribution'), L('Desarrollo del sistema web con acceso por usuario, registro QR y evidencia fotográfica.','Web system development with user access, QR-linked records and photo evidence.')],
@@ -48,6 +53,7 @@
   function featuredProof(p) {
     const proof = {
       'los-skeepers': [['18', L('tablas SQL', 'SQL tables')], ['11', L('gráficas', 'charts')], ['35', L('consultas', 'queries')]],
+      'astramedic': [['2', L('asistentes', 'assistants')], ['Bot', L('chatbot', 'chatbot')], ['Live', L('sitio publicado', 'published site')]],
       'fleetcontrol': [['09', L('pilotos', 'drivers')], ['QR', L('registro', 'registration')], ['R2', L('evidencia', 'evidence')]],
       'sunset-sessions': [['React', L('interfaz', 'interface')], ['WA', L('entradas', 'tickets')], ['Live', L('sitio publicado', 'published site')]]
     };

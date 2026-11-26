@@ -17,7 +17,7 @@
      demo      sitio en vivo ("" si no hay)
      github    repo público ("" si es privado)
      build     "Cómo está hecho": filas [tipo, { es, en }]
-               tipos: purpose | data | access | hosting | domain | libs
+               tipos: purpose | data | analytics | chatbot | access | hosting | domain | libs
    Solo se escribe lo que está verificado en el código o el sitio.
    ============================================================ */
 
@@ -48,6 +48,29 @@ const PROJECTS = [
       ["hosting", { es: "Contenedor Docker desplegado en Railway.", en: "Docker container deployed on Railway." }],
       ["domain",  { es: "Dominio propio: losskeepers.com", en: "Custom domain: losskeepers.com" }],
       ["libs",    { es: "Node.js + Express · React + Vite + Recharts (panel) · multer (subir fotos) · exceljs (exportar a Excel) · geoip-lite (país aproximado, sin guardar la IP) · node-cron.", en: "Node.js + Express · React + Vite + Recharts (panel) · multer (photo uploads) · exceljs (Excel export) · geoip-lite (approximate country, IP not stored) · node-cron." }],
+    ],
+  },
+  {
+    id: "astramedic",
+    name: "Astramedic",
+    cat: "freelance",
+    sold: true,
+    featured: true,
+    client: { es: "Astramedic — atención médica y veterinaria a domicilio", en: "Astramedic — home medical and veterinary care" },
+    desc: {
+      es: "Sitio de un servicio de atención médica y veterinaria a domicilio en Guatemala: planes anuales para personas y mascotas, servicios y contacto, con dos asistentes virtuales que resuelven las dudas de los usuarios.",
+      en: "Website for a home medical and veterinary care service in Guatemala: yearly plans for people and pets, services and contact, with two virtual assistants that answer users' questions.",
+    },
+    tech: ["React", "Vite", "JavaScript", "HTML5", "CSS3", "Railway"],
+    img: "img/proyectos/astramedic.jpg",
+    demo: "https://www.astra-medic.com/",
+    github: "",
+    build: [
+      ["purpose", { es: "Presentar el servicio, comparar los planes de personas y mascotas y guiar al usuario hasta el contacto.", en: "Present the service, compare plans for people and pets and guide the user to contact." }],
+      ["chatbot", { es: "Chatbot integrado con dos asistentes animados (Astra para personas y Miki para mascotas) que responden dudas por temas o pregunta escrita y derivan a WhatsApp.", en: "Built-in chatbot with two animated assistants (Astra for people, Miki for pets) that answer questions by topic or typed question and hand off to WhatsApp." }],
+      ["hosting", { es: "Publicado en un servidor en Railway.", en: "Published on a server on Railway." }],
+      ["domain",  { es: "Dominio propio: astra-medic.com", en: "Custom domain: astra-medic.com" }],
+      ["libs",    { es: "React + JSX · Vite · Framer Motion (animaciones).", en: "React + JSX · Vite · Framer Motion (animations)." }],
     ],
   },
   {
@@ -338,6 +361,7 @@ const BUILD_LABELS = {
   purpose: { icon: "fa-solid fa-bullseye",       es: "Función principal", en: "Main purpose" },
   data:    { icon: "fa-solid fa-database",       es: "Datos",             en: "Data" },
   analytics: { icon: "fa-solid fa-chart-line",   es: "Análisis de datos", en: "Data analysis" },
+  chatbot: { icon: "fa-solid fa-robot",          es: "Asistente virtual", en: "Virtual assistant" },
   access:  { icon: "fa-solid fa-lock",           es: "Acceso",            en: "Access" },
   hosting: { icon: "fa-solid fa-server",         es: "Hosting",           en: "Hosting" },
   domain:  { icon: "fa-solid fa-globe",          es: "Dominio",           en: "Domain" },
